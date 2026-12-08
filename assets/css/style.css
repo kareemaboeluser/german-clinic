@@ -106,3 +106,5 @@ ul,ol{list-style:none}
   .dept__p{font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* qa-typo: Arabic branch labels are not mono, and Arabic never takes tracking */
+.br__k.mono{font-family:inherit;letter-spacing:normal!important;font-size:11px}
